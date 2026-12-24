@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد محمود · ميديا باير ومتخصص تسويق عقاري</title>
+<meta name="description" content="ميديا باير ومتخصص تسويق عقاري في القاهرة. حملات ميتا للعقار، ربط التسويق بالمبيعات بـCRM وإجراءات واضحة، وتقارير بأرقام.">
+<meta name="theme-color" content="#F6EFE3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="محمد محمود · ميديا باير ومتخصص تسويق عقاري">
+<meta property="og:description" content="حملات ميتا للعقار، ربط التسويق بالمبيعات بـCRM وإجراءات واضحة، وتقارير بأرقام.">
+<meta property="og:image" content="https://mohamed-mahmoud-growth.github.io/assets/work-01-meta-campaign.png">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F6EFE3'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' font-weight='700' text-anchor='middle' fill='%23A9691F'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F6EFE3;
+    --cream-2:#FBF6EC;
+    --card:#FFFDF9;
+    --line:#E4D5BE;
+    --ink:#2C1F18;
+    --ink-soft:#5C4A3E;
+    --caramel:#A9691F;
+    --caramel-soft:#C08A4E;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Cairo','Segoe UI',Tahoma,system-ui,sans-serif;
+    font-size:17px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1040px;margin:0 auto;padding-inline:22px}
+  a{color:var(--caramel);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* header */
+  .site-head{
+    position:sticky;top:0;z-index:20;
+    background:rgba(246,239,227,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .brand{font-weight:800;font-size:1.05rem;letter-spacing:.2px}
+  .brand span{color:var(--caramel)}
+
+  /* buttons */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:11px 22px;border-radius:999px;
+    font-family:inherit;font-size:.98rem;font-weight:700;
+    border:1px solid transparent;cursor:pointer;
+    transition:transform .15s ease, background .15s ease, color .15s ease;
+    text-decoration:none;
+  }
+  .btn:hover{text-decoration:none;transform:translateY(-1px)}
+  .btn-primary{background:var(--ink);color:var(--cream-2)}
+  .btn-primary:hover{background:#3d2c22}
+  .btn-secondary{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn-secondary:hover{background:rgba(44,31,24,.06)}
+  .btn-ghost{background:transparent;color:var(--caramel);border-color:var(--caramel-soft);padding:8px 18px;font-size:.92rem}
+  .btn-ghost:hover{background:rgba(169,105,31,.08)}
+
+  /* hero */
+  .hero{padding-block:76px 34px}
+  .eyebrow{
+    display:inline-block;margin:0 0 18px;
+    font-size:.82rem;font-weight:700;letter-spacing:.5px;
+    color:var(--caramel);
+    background:rgba(192,138,78,.14);
+    border:1px solid rgba(192,138,78,.35);
+    padding:5px 14px;border-radius:999px;
+  }
+  .hero h1{
+    margin:0;
+    font-size:clamp(2.1rem,6.2vw,3.5rem);
+    font-weight:800;line-height:1.25;letter-spacing:-.5px;
+  }
+  .role{
+    margin:10px 0 0;
+    font-size:clamp(1.05rem,2.6vw,1.3rem);
+    font-weight:700;color:var(--ink-soft);
+  }
+  .lead{
+    margin:20px 0 0;max-width:62ch;
+    font-size:1.06rem;color:var(--ink-soft);
+  }
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+  /* sections */
+  section{padding-block:56px}
+  .sec-label{
+    margin:0 0 8px;
+    font-size:.82rem;font-weight:700;letter-spacing:.6px;
+    color:var(--caramel);
+  }
+  h2{
+    margin:0 0 8px;
+    font-size:clamp(1.4rem,3.6vw,1.9rem);
+    font-weight:800;line-height:1.35;
+  }
+  .sec-note{margin:0 0 26px;color:var(--ink-soft);font-size:.98rem}
+
+  /* numbers */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .stat{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:26px 22px;
+  }
+  .stat .num{
+    display:block;
+    font-size:clamp(1.9rem,4.6vw,2.4rem);
+    font-weight:800;line-height:1.2;color:var(--caramel);
+    font-variant-numeric:tabular-nums;
+  }
+  .stat .num small{font-size:.55em;font-weight:700;color:var(--ink-soft);margin-inline-start:6px}
+  .stat p{margin:10px 0 0;font-size:.97rem;color:var(--ink-soft)}
+
+  /* services */
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .service{
+    display:flex;flex-direction:column;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:26px 24px;
+  }
+  .service h3{margin:0;font-size:1.14rem;font-weight:800;line-height:1.5}
+  .service .desc{margin:8px 0 18px;font-size:.95rem;color:var(--ink-soft)}
+  .tier{
+    display:flex;align-items:baseline;justify-content:space-between;gap:10px;
+    padding-block:12px;
+    border-top:1px dashed var(--line);
+  }
+  .tier:first-of-type{border-top:1px solid var(--line)}
+  .tier .t-name{font-weight:700;font-size:.96rem}
+  .tier .t-price{font-weight:800;color:var(--caramel);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .tier .t-meta{display:block;font-size:.85rem;color:var(--ink-soft);font-weight:400}
+  .tier .t-detail{display:block;margin-top:4px;font-size:.86rem;color:var(--ink-soft);line-height:1.7}
+  .tier-body{flex:1}
+
+  /* portfolio */
+  .work{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .work figure{
+    margin:0;background:var(--card);
+    border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  }
+  .work img{display:block;width:100%;height:auto;background:var(--cream-2)}
+  .work figcaption{padding:18px 20px 22px}
+  .work figcaption h3{margin:0 0 6px;font-size:1.02rem;font-weight:800;line-height:1.5}
+  .work figcaption p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+  /* experience */
+  .exp{list-style:none;margin:0;padding:0;max-width:720px}
+  .exp li{
+    display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 18px;
+    padding-block:14px;border-bottom:1px dashed var(--line);
+  }
+  .exp li:last-child{border-bottom:none}
+  .exp .t{font-weight:700}
+  .exp .d{font-size:.9rem;color:var(--ink-soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .chip{
+    font-size:.86rem;font-weight:600;color:var(--ink-soft);
+    background:rgba(192,138,78,.12);
+    border:1px solid rgba(192,138,78,.3);
+    padding:6px 14px;border-radius:999px;
+  }
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:8px}
+  .contact-grid a{
+    display:flex;flex-direction:column;gap:2px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:16px 20px;
+    color:var(--ink);
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  .contact-grid a:hover{border-color:var(--caramel-soft);text-decoration:none;transform:translateY(-1px)}
+  .contact-grid .k{font-size:.82rem;color:var(--caramel);font-weight:700}
+  .contact-grid .v{font-weight:700;font-size:.98rem;direction:ltr;text-align:right;word-break:break-word}
+  .contact-grid .v.ar{direction:rtl;text-align:right}
+
+  footer{
+    border-top:1px solid var(--line);
+    padding-block:26px 34px;
+    font-size:.88rem;color:var(--ink-soft);
+  }
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+
+  @media (max-width:720px){
+    body{font-size:16px}
+    .hero{padding-block:52px 22px}
+    section{padding-block:42px}
+    .work{grid-template-columns:1fr}
+    .head-inner{height:58px}
+    .brand{font-size:.98rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <span class="brand">محمد محمود<span>.</span></span>
+    <a class="btn btn-ghost" href="https://wa.me/201115749483" target="_blank" rel="noopener noreferrer">تواصل</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero wrap" id="top">
+    <p class="eyebrow">ميديا باينج · تسويق عقاري</p>
+    <h1>محمد محمود</h1>
+    <p class="role">ميديا باير ومتخصص تسويق عقاري</p>
+    <p class="lead">
+      بأدير حملات ميتا لمشاريع وشركات عقارية، وأربط الحملة بمسار بيع واضح: CRM، وإجراءات مكتوبة، وتدريب لفريق البيع، وتقرير بأرقام.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://wa.me/201115749483" target="_blank" rel="noopener noreferrer">تواصل على واتساب</a>
+      <button class="btn btn-secondary" type="button" data-scroll="#work">شوف الأعمال</button>
+    </div>
+  </section>
+
+  <section class="wrap" id="numbers">
+    <p class="sec-label">الأرقام</p>
+    <h2>ثلاثة أرقام تلخّص الشغل</h2>
+    <p class="sec-note">من شغل على مشاريع عقارية في مصر.</p>
+    <div class="stats">
+      <div class="stat">
+        <span class="num">3 مليون <small>جنيه</small></span>
+        <p>صفقة أُغلقت في أول أسبوع عمل.</p>
+      </div>
+      <div class="stat">
+        <span class="num">25 مليون <small>جنيه</small></span>
+        <p>مبيعات على ميزانية إعلانات 150 ألف جنيه.</p>
+      </div>
+      <div class="stat">
+        <span class="num">CRM من الصفر</span>
+        <p>نظام متابعة عملاء على Google Sheets وAppSheet، مع تدريب فريق البيع عليه.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="services">
+    <p class="sec-label">الخدمات</p>
+    <h2>ثلاث خدمات، باقاتها وأسعارها واضحة</h2>
+    <p class="sec-note">الأسعار بالدولار، والتسليم بمواعيد محددة. الطلب من خلال مستقل أو خمسات.</p>
+    <div class="services">
+
+      <article class="service">
+        <h3>إدارة حملات ميتا لمشاريع وشركات عقارية</h3>
+        <p class="desc">حملة كاملة: بنية الحملة، الجمهور، النسخ الإعلانية، البيكسل وحدث التحويل، تحسين دوري، وتقرير بالنتائج.</p>
+        <div class="tier-body">
+          <div class="tier">
+            <div>
+              <span class="t-name">الأساسية</span>
+              <span class="t-meta">5 أيام</span>
+              <span class="t-detail">حملة واحدة · جمهور واحد · نسختين إعلانيتين · بيكسل وحدث تحويل · تحسين 3 أيام · تقرير نهائي</span>
+            </div>
+            <span class="t-price">$20</span>
+          </div>
+          <div class="tier">
+            <div>
+              <span class="t-name">المتقدمة</span>
+              <span class="t-meta">7 أيام</span>
+              <span class="t-detail">حملتين · 3 جماهير · 4 نسخ · اختبار A/B · متابعة 14 يوم · تقرير أسبوعي · تصدير الليدز لفريق البيع</span>
+            </div>
+            <span class="t-price">$45</span>
+          </div>
+          <div class="tier">
+            <div>
+              <span class="t-name">الاحترافية</span>
+              <span class="t-meta">7 أيام إعداد + 30 يوم إدارة</span>
+              <span class="t-detail">إدارة شهر كامل · حتى 3 حملات · 6 نسخ · تحسين أسبوعي · تقرير شهري · مكالمة مراجعة · خطة الشهر التالي</span>
+            </div>
+            <span class="t-price">$90</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="service">
+        <h3>مراجعة حساب إعلاني</h3>
+        <p class="desc">مراجعة بنية الحساب والاستهداف والتتبع، وتقرير بتوصيات مرتبة بالأولوية وخطة إصلاح.</p>
+        <div class="tier-body">
+          <div class="tier">
+            <div>
+              <span class="t-name">الأساسية</span>
+              <span class="t-meta">يومان</span>
+              <span class="t-detail">حساب واحد · تقرير 5 إلى 7 صفحات · 5 توصيات مرتبة · خطة إصلاح مختصرة</span>
+            </div>
+            <span class="t-price">$10</span>
+          </div>
+          <div class="tier">
+            <div>
+              <span class="t-name">الموسعة</span>
+              <span class="t-meta">4 أيام</span>
+              <span class="t-detail">حسابان · تقرير مفصّل · مكالمة 30 دقيقة · خطة إصلاح 30 يوم بمهام أسبوعية</span>
+            </div>
+            <span class="t-price">$25</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="service">
+        <h3>تصميم منشورات وإعلانات سوشيال ميديا</h3>
+        <p class="desc">تصميمات عربية جاهزة للنشر، بالنصوص والمقاسات، بتنفيذ فريق التصميم.</p>
+        <div class="tier-body">
+          <div class="tier">
+            <div>
+              <span class="t-name">الأساسية</span>
+              <span class="t-meta">3 أيام</span>
+              <span class="t-detail">3 تصاميم بمقاس واحد · النص الإعلاني · ملفات PNG وJPG</span>
+            </div>
+            <span class="t-price">$12</span>
+          </div>
+          <div class="tier">
+            <div>
+              <span class="t-name">المتقدمة</span>
+              <span class="t-meta">4 أيام</span>
+              <span class="t-detail">8 تصاميم بمقاسين · 3 ستوري · النصوص · ملفات PNG وJPG</span>
+            </div>
+            <span class="t-price">$25</span>
+          </div>
+          <div class="tier">
+            <div>
+              <span class="t-name">الاحترافية</span>
+              <span class="t-meta">5 إلى 6 أيام</span>
+              <span class="t-detail">15 تصميم · 5 ستوري · هوية بصرية بسيطة (ألوان وخطوط) · ملفات مصدرية</span>
+            </div>
+            <span class="t-price">$45</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="wrap" id="work">
+    <p class="sec-label">معرض الأعمال</p>
+    <h2>أربعة نماذج</h2>
+    <p class="sec-note">نماذج ببيانات تجريبية للعرض، ومن غير أسماء شركات أو عملاء.</p>
+    <div class="work">
+      <figure>
+        <img src="assets/work-01-meta-campaign.png" alt="نموذج: حملة إعلانية على ميتا لمشروع عقاري، والنتيجة صفقة بـ3 مليون جنيه في أول أسبوع" loading="lazy" width="1080" height="1080">
+        <figcaption>
+          <h3>حملة إعلانية على ميتا لمشروع عقاري</h3>
+          <p>تحديد الشريحة والرسالة لكل جمهور، بناء الحملة على فيسبوك وإنستغرام، إعداد البيكسل وحدث الليد، واختبار نسخ إعلانية مع تحسين يومي. النتيجة: صفقة بـ3 مليون جنيه في أول أسبوع.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <img src="assets/work-02-crm-system.png" alt="نموذج: نظام متابعة عملاء CRM من الصفر على Google Sheets وAppSheet" loading="lazy" width="1080" height="1080">
+        <figcaption>
+          <h3>نظام متابعة عملاء (CRM) من الصفر</h3>
+          <p>نظام على Google Sheets وAppSheet: كل ليد له مرحلة ومسؤول وموعد متابعة، وتقارير لحالة الليدز مع فريق البيع.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <img src="assets/work-03-sops-training.png" alt="نموذج: دليل إجراءات SOPs وتدريب فريق بيع" loading="lazy" width="1080" height="1080">
+        <figcaption>
+          <h3>دليل إجراءات (SOPs) وتدريب فريق بيع</h3>
+          <p>إجراءات مكتوبة لتسليم الليد ومتابعته، وتدريب الفريق عليها. النتيجة: مسؤوليات واضحة وتسليم موحّد وتدريب أسرع.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <img src="assets/work-04-dashboard.png" alt="نموذج: لوحة مؤشرات وتقارير تسويقية" loading="lazy" width="1080" height="1080">
+        <figcaption>
+          <h3>لوحة مؤشرات وتقارير تسويقية</h3>
+          <p>لوحة تقارير أسبوعية بمؤشرات الحملة والليد والتكلفة، تُقرأ مع فريق البيع وتُبنى عليها قرارات الصرف.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap" id="experience">
+    <p class="sec-label">الخبرة</p>
+    <h2>المسميات والمدد</h2>
+    <ul class="exp">
+      <li><span class="t">مستشار إدارة عمليات ومراجعة</span><span class="d">يوليو 2026 – الآن</span></li>
+      <li><span class="t">مدير تسويق ومبيعات عقارية</span><span class="d">نوفمبر 2025 – يونيو 2026</span></li>
+      <li><span class="t">مدير تسويق</span><span class="d">أبريل 2024 – أكتوبر 2025</span></li>
+      <li><span class="t">مدير مشاريع رقمية</span><span class="d">مايو 2023 – أكتوبر 2023</span></li>
+      <li><span class="t">مدير عمليات تسويق</span><span class="d">مارس 2022 – ديسمبر 2022</span></li>
+      <li><span class="t">مدير فرع</span><span class="d">2015 – 2019</span></li>
+    </ul>
+    <div class="chips">
+      <span class="chip">إعلانات ميتا</span>
+      <span class="chip">تسويق عقاري</span>
+      <span class="chip">CRM وAppSheet</span>
+      <span class="chip">SOPs وتدريب فرق بيع</span>
+      <span class="chip">تقارير ومؤشرات</span>
+      <span class="chip">إدارة فريق تصميم</span>
+    </div>
+  </section>
+
+  <section class="wrap" id="contact">
+    <p class="sec-label">تواصل</p>
+    <h2>كلمني على القناة اللي تريحك</h2>
+    <p class="sec-note">القاهرة، مصر.</p>
+    <div class="contact-grid">
+      <a href="https://wa.me/201115749483" target="_blank" rel="noopener noreferrer">
+        <span class="k">واتساب</span>
+        <span class="v">01115749483</span>
+      </a>
+      <a href="mailto:moh.mah.ali@hotmail.com" target="_blank" rel="noopener noreferrer">
+        <span class="k">إيميل</span>
+        <span class="v">moh.mah.ali@hotmail.com</span>
+      </a>
+      <a href="https://www.linkedin.com/in/moh-mah-ali" target="_blank" rel="noopener noreferrer">
+        <span class="k">لينكدإن</span>
+        <span class="v">/in/moh-mah-ali</span>
+      </a>
+      <a href="https://mostaql.com/u/mohamed_m283" target="_blank" rel="noopener noreferrer">
+        <span class="k">مستقل</span>
+        <span class="v">/u/mohamed_m283</span>
+      </a>
+      <a href="https://khamsat.com/user/mohamed_m283" target="_blank" rel="noopener noreferrer">
+        <span class="k">خمسات</span>
+        <span class="v">/user/mohamed_m283</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>محمد محمود · القاهرة، مصر</span>
+    <span>2026</span>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('[data-scroll]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.querySelector(btn.getAttribute('data-scroll'));
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+</script>
+
+</body>
+</html>
